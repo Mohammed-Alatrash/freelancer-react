@@ -1,0 +1,10 @@
+.nav { background: var(--dark); padding: 1rem 0; text-transform: uppercase; }
+
+.link {
+  --bs-nav-link-color: #fff;
+  --bs-nav-link-hover-color: var(--teal);
+  --bs-navbar-active-color: var(--teal);
+}
+@media (min-width: 992px) {
+  .link:global(.active) { --bs-navbar-active-color: #fff; background: var(--teal); }
+}

@@ -1,0 +1,12 @@
+/* Global styles: colors, fonts and the star divider shared by the sections */
+:root { --dark: #2c3e50; --teal: #1abc9c; }
+html { scroll-behavior: smooth; }
+body { font-family: Lato, system-ui, sans-serif; color: var(--dark); overflow-x: hidden; }
+h1, h2, h3, .navbar { font-family: Montserrat, sans-serif; font-weight: 700; }
+section[id] { scroll-margin-top: 4.5rem; }
+.section-title { font-size: 2.25rem; letter-spacing: .05em; text-transform: uppercase; text-align: center; margin-bottom: 0; }
+.divider { width: 100%; display: flex; justify-content: center; align-items: center; margin: 1.25rem 0 1.5rem; }
+.divider::before, .divider::after { content: ""; width: 100%; max-width: 7rem; height: .25rem; background: currentColor; border-radius: 1rem; }
+.divider::before { margin-right: 1rem; }
+.divider::after { margin-left: 1rem; }
+.divider-icon { flex: none; width: 2rem; height: 2rem; background: currentColor; clip-path: polygon(50% 0, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%); }

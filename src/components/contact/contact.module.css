@@ -1,0 +1,8 @@
+.send {
+  --bs-btn-bg: var(--teal);
+  --bs-btn-border-color: var(--teal);
+  --bs-btn-hover-bg: #159a80;
+  --bs-btn-hover-border-color: #159a80;
+  --bs-btn-active-bg: #159a80;
+  --bs-btn-active-border-color: #159a80;
+}
